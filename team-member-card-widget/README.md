@@ -1,139 +1,76 @@
-# Team Member Card Widget for Elementor
+# Team Member Card Widget
 
-A custom WordPress plugin that adds a professional Team Member Card widget to Elementor, allowing you to showcase your team members with photos, roles, bios, and LinkedIn profiles.
+A custom Elementor widget that displays team member information in a beautiful card layout.
 
-## 📋 Features
+## Description
 
-- **Custom Elementor Widget**: Fully integrated with Elementor's drag-and-drop interface
-- **Comprehensive Controls**:
-  - Name field (text input)
-  - Role field (text input)
-  - Bio field (textarea with WYSIWYG)
-  - Photo upload (media library integration)
-  - LinkedIn URL field (with external link options)
-- **Advanced Styling Options**:
-  - Card background, border, shadow, and padding controls
-  - Image size and border radius customization
-  - Typography controls for name, role, and bio
-  - LinkedIn button color customization
-- **Responsive Design**: Mobile-friendly and adapts to all screen sizes
-- **Security Best Practices**: All inputs sanitized and outputs escaped
-- **Clean Code**: Well-documented, following WordPress and Elementor coding standards
+Team Member Card Widget is a WordPress plugin that extends Elementor with a custom widget for displaying team members. It allows you to showcase your team in an attractive card format with customizable options for images, names, positions, and social media links.
 
-## 🔧 Requirements
+## Features
+
+- **Easy Integration**: Seamlessly integrates with Elementor page builder
+- **Customizable Card Layout**: Display team member information in a clean, professional card design
+- **Responsive Design**: Fully responsive and mobile-friendly
+- **Image Support**: Add team member photos with image controls
+- **Social Media Links**: Include social media profiles for each team member
+- **Flexible Styling**: Customize colors, typography, and spacing through Elementor's interface
+- **Lightweight**: Optimized for performance with minimal overhead
+
+## Requirements
 
 - WordPress 5.0 or higher
 - PHP 7.0 or higher
-- Elementor 3.0.0 or higher (free version)
+- Elementor 3.0.0 or higher
 
-## 📦 Installation
+## Installation
 
-### Method 1: Upload via WordPress Admin
+### Manual Installation
 
-1. Download the plugin folder as a ZIP file
-2. Log in to your WordPress admin dashboard
-3. Navigate to **Plugins > Add New**
-4. Click **Upload Plugin** button at the top
-5. Choose the `team-member-card-widget.zip` file
-6. Click **Install Now**
-7. After installation, click **Activate Plugin**
+1. Download the plugin files
+2. Upload the `team-member-card-widget` folder to the `/wp-content/plugins/` directory
+3. Activate the plugin through the 'Plugins' menu in WordPress
+4. Edit a page with Elementor
+5. Search for "Team Member Card" in the Elementor widget panel
+6. Drag and drop the widget to your page
 
-### Method 2: Manual Installation via FTP
+### From WordPress Admin
 
-1. Download the plugin folder
-2. Extract the ZIP file
-3. Upload the `team-member-card-widget` folder to `/wp-content/plugins/` directory via FTP
-4. Log in to WordPress admin dashboard
-5. Navigate to **Plugins**
-6. Find **Team Member Card Widget** and click **Activate**
+1. Navigate to Plugins > Add New
+2. Search for "Team Member Card Widget"
+3. Click "Install Now" and then "Activate"
 
-### Method 3: Direct Folder Copy (for development)
+## Usage
 
-1. Copy the entire `team-member-card-widget` folder
-2. Paste it into your WordPress installation at: `wp-content/plugins/`
-3. Go to WordPress admin > Plugins
-4. Activate **Team Member Card Widget**
+1. **Edit a Page with Elementor**: Open any page or post with Elementor
+2. **Find the Widget**: In the Elementor panel, search for "Team Member Card"
+3. **Add to Page**: Drag and drop the widget to your desired location
+4. **Customize**: Configure the team member details:
+   - Upload a profile image
+   - Enter the member's name
+   - Add their position/title
+   - Include a description or bio
+   - Add social media links
+5. **Style**: Use Elementor's styling options to customize colors, fonts, and spacing
+6. **Publish**: Save or publish your changes
 
-## 🚀 Usage
+## Configuration
 
-### Adding the Widget to a Page
+The widget provides various customization options through Elementor's interface:
 
-1. Edit any page/post with **Elementor**
-2. In the left sidebar, search for **"Team Member Card"**
-3. Drag the widget onto your page
-4. The widget will appear in the **General** category
+### Content Tab
+- **Image**: Upload team member photo
+- **Name**: Team member's name
+- **Position**: Job title or role
+- **Description**: Brief bio or description
+- **Social Links**: Add social media profiles
 
-### Configuring the Widget
+### Style Tab
+- **Card Styling**: Background color, borders, shadows
+- **Image Styling**: Size, border radius, spacing
+- **Typography**: Font family, size, weight, color
+- **Spacing**: Margins and padding controls
 
-#### Content Tab
-
-1. **Name**: Enter the team member's full name
-2. **Role**: Enter their job title or role
-3. **Bio**: Add a description or biography (supports paragraph formatting)
-4. **Photo**: Click to upload or select an image from the media library
-5. **LinkedIn URL**: Enter the LinkedIn profile URL
-   - Toggle "Open in new window" if desired
-   - Toggle "Add nofollow" for SEO purposes
-
-#### Style Tab
-
-Customize the appearance with these options:
-
-- **Card**: Background color, border, border radius, box shadow, padding
-- **Image**: Size and border radius
-- **Name**: Color and typography
-- **Role**: Color and typography
-- **Bio**: Color and typography
-- **LinkedIn Button**: Background color, text color, and typography
-
-## 🎨 Customization
-
-### CSS Customization
-
-The plugin includes a default stylesheet at:
-```
-/assets/css/team-member-card.css
-```
-
-You can override styles in your theme's CSS file using these classes:
-
-- `.team-member-card` - Main card container
-- `.team-member-photo` - Photo wrapper
-- `.team-member-photo img` - Photo image
-- `.team-member-content` - Content wrapper
-- `.team-member-name` - Name heading
-- `.team-member-role` - Role text
-- `.team-member-bio` - Bio text
-- `.team-member-linkedin` - LinkedIn button
-
-### Example Custom CSS
-
-```css
-.team-member-card {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-    color: #ffffff;
-}
-
-.team-member-name {
-    color: #ffffff;
-}
-```
-
-## 🔒 Security Features
-
-This plugin implements WordPress security best practices:
-
-- **Input Sanitization**: All user inputs are sanitized using WordPress functions
-  - `esc_html()` for text fields
-  - `esc_url()` for URLs
-  - `wp_kses_post()` for bio content
-- **Output Escaping**: All outputs are properly escaped
-  - `esc_attr()` for HTML attributes
-  - `esc_html__()` for translatable strings
-- **Nonce Verification**: WordPress handles nonce verification through Elementor
-- **Direct Access Prevention**: Files cannot be accessed directly (ABSPATH check)
-
-## 📝 Code Structure
+## File Structure
 
 ```
 team-member-card-widget/
@@ -146,97 +83,74 @@ team-member-card-widget/
 └── README.md
 ```
 
-### File Descriptions
+## Frequently Asked Questions
 
-- **team-member-card-widget.php**: Main plugin file with initialization, dependency checks, and widget registration
-- **widgets/team-member-card.php**: Widget class with controls and render methods
-- **assets/css/team-member-card.css**: Default styling for the widget
+### Does this plugin require Elementor?
 
-## 🐛 Troubleshooting
+Yes, this plugin is an extension for Elementor and requires Elementor (free version) to be installed and activated.
 
-### Widget Not Appearing in Elementor
+### Is it compatible with Elementor Pro?
 
-1. Ensure Elementor is installed and activated
-2. Check that the plugin is activated in WordPress admin
-3. Clear Elementor cache: **Elementor > Tools > Regenerate CSS**
-4. Clear browser cache
+Yes, the widget works with both free and Pro versions of Elementor.
 
-### Styles Not Loading
+### Can I use multiple widgets on the same page?
 
-1. Regenerate Elementor CSS files
-2. Check browser console for 404 errors
-3. Verify file permissions on the assets folder
+Absolutely! You can add as many team member cards as needed on a single page.
 
-### Admin Notices
+### Is the widget responsive?
 
-The plugin will show notices if:
-- Elementor is not installed
-- Elementor version is below 3.0.0
-- PHP version is below 7.0
+Yes, the widget is fully responsive and works on all devices and screen sizes.
 
-## 🎬 Demo
+## Support
 
-The widget creates a professional card layout featuring:
-- Circular profile photo at the top
-- Name displayed prominently
-- Role in uppercase with letter spacing
-- Bio with paragraph formatting
-- LinkedIn button with icon
-- Hover effects for enhanced interactivity
-- Fully responsive design
+For support, feature requests, or bug reports, please contact the plugin author.
 
-## 🛠 Development
-
-### Built With
-
-- WordPress Plugin API
-- Elementor Widget API
-- PHP 7.0+
-- Modern CSS3
-
-### Coding Standards
-
-- Follows WordPress Coding Standards
-- Follows Elementor Widget Development Guidelines
-- PSR-4 autoloading compatible structure
-- Comprehensive inline documentation
-
-## 📄 License
-
-This plugin is licensed under GPL v2 or later.
-
-## 👤 Author
-
-**Your Name**
-- Website: https://yourwebsite.com
-
-## 🤝 Contributing
-
-This is a demonstration project created for a technical assessment. 
-
-## 📞 Support
-
-For issues or questions about this plugin, please refer to the screen recording demonstration or contact the developer.
-
-## ✅ Changelog
+## Changelog
 
 ### Version 1.0.0
 - Initial release
-- Team Member Card widget with all core features
-- Full Elementor integration
+- Basic team member card functionality
+- Image, name, position, and description fields
 - Responsive design
-- Security implementations
-- Style customization options
+- Elementor integration
 
-## 📸 Screenshots
+## Credits
 
-(Screenshots would typically be included here showing:)
-1. Widget in Elementor panel
-2. Content controls interface
-3. Style controls interface
-4. Front-end display example
-5. Responsive display on mobile
+**Author**: Gaurang Suthar  
+**Version**: 1.0.0  
+**License**: GPL v2 or later
+
+## License
+
+This plugin is licensed under the GPL v2 or later.
+
+```
+This program is free software; you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation; either version 2 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+GNU General Public License for more details.
+```
+
+## Contributing
+
+Contributions are welcome! If you'd like to contribute to this plugin, please follow these steps:
+
+1. Fork the repository
+2. Create a new branch for your feature
+3. Make your changes
+4. Submit a pull request
+
+## Additional Resources
+
+- [Elementor Documentation](https://elementor.com/help/)
+- [WordPress Plugin Handbook](https://developer.wordpress.org/plugins/)
+- [Elementor Developer Documentation](https://developers.elementor.com/)
 
 ---
 
-**Note**: This plugin requires Elementor to be installed and activated. It will not function without Elementor.
+**Note**: This plugin requires Elementor to be installed and activated on your WordPress site.
