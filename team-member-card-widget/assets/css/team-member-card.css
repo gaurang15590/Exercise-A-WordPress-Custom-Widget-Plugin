@@ -1,0 +1,164 @@
+/**
+ * Team Member Card Widget Styles
+ *
+ * @package Team_Member_Card_Widget
+ * @since 1.0.0
+ */
+
+/* Main Card Container */
+.team-member-card {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.team-member-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Photo Styles */
+.team-member-photo {
+    margin-bottom: 20px;
+}
+
+.team-member-photo img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #f0f0f0;
+    transition: border-color 0.3s ease;
+}
+
+.team-member-card:hover .team-member-photo img {
+    border-color: #0077b5;
+}
+
+/* Content Container */
+.team-member-content {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Name Styles */
+.team-member-name {
+    font-size: 24px;
+    font-weight: 700;
+    color: #333333;
+    margin: 0;
+    line-height: 1.3;
+}
+
+/* Role Styles */
+.team-member-role {
+    font-size: 16px;
+    font-weight: 500;
+    color: #666666;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Bio Styles */
+.team-member-bio {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #777777;
+    margin: 10px 0;
+}
+
+.team-member-bio p {
+    margin: 0 0 10px 0;
+}
+
+.team-member-bio p:last-child {
+    margin-bottom: 0;
+}
+
+/* LinkedIn Button Styles */
+.team-member-linkedin {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #0077b5;
+    color: #ffffff;
+    padding: 12px 24px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin-top: 10px;
+}
+
+.team-member-linkedin:hover {
+    background-color: #005885;
+    transform: scale(1.05);
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.team-member-linkedin:active {
+    transform: scale(0.98);
+}
+
+.team-member-linkedin svg {
+    margin-right: 8px;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .team-member-card {
+        padding: 20px;
+        max-width: 100%;
+    }
+
+    .team-member-name {
+        font-size: 20px;
+    }
+
+    .team-member-role {
+        font-size: 14px;
+    }
+
+    .team-member-bio {
+        font-size: 13px;
+    }
+
+    .team-member-photo img {
+        width: 120px;
+        height: 120px;
+    }
+}
+
+@media (max-width: 480px) {
+    .team-member-card {
+        padding: 15px;
+    }
+
+    .team-member-name {
+        font-size: 18px;
+    }
+
+    .team-member-role {
+        font-size: 13px;
+    }
+
+    .team-member-photo img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .team-member-linkedin {
+        padding: 10px 20px;
+        font-size: 13px;
+    }
+}
